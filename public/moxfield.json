@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Moxfield",
-  "updatedAt": "2026-11-27T15:10:47-08:00",
+  "updatedAt": "2026-11-28T15:06:05-08:00",
   "cards": [
     {
       "qty": 1,
@@ -2129,15 +2129,6 @@
     },
     {
       "qty": 1,
-      "name": "Maskwood Nexus",
-      "set": "blc",
-      "collectorNumber": "279",
-      "foil": "",
-      "condition": "Near Mint",
-      "language": "English"
-    },
-    {
-      "qty": 1,
       "name": "Massacre Girl, Known Killer",
       "set": "ecc",
       "collectorNumber": "79",
@@ -2825,15 +2816,6 @@
       "name": "Riveteers Overlook",
       "set": "ecc",
       "collectorNumber": "162",
-      "foil": "",
-      "condition": "Near Mint",
-      "language": "English"
-    },
-    {
-      "qty": 1,
-      "name": "Roaming Throne",
-      "set": "plci",
-      "collectorNumber": "258p",
       "foil": "",
       "condition": "Near Mint",
       "language": "English"
@@ -4022,15 +4004,6 @@
       "name": "Worldspine Wurm",
       "set": "dsc",
       "collectorNumber": "206",
-      "foil": "",
-      "condition": "Near Mint",
-      "language": "English"
-    },
-    {
-      "qty": 1,
-      "name": "Worn Powerstone",
-      "set": "cmm",
-      "collectorNumber": "984",
       "foil": "",
       "condition": "Near Mint",
       "language": "English"
