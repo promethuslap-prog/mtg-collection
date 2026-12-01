@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Moxfield",
-  "updatedAt": "2026-11-30T19:01:05-08:00",
+  "updatedAt": "2026-11-30T19:18:04-08:00",
   "decks": [
     {
       "id": "kSTJWQLfF0qD7VUPmHsl1w",
@@ -31,6 +31,13 @@
           "name": "Agate Instigator",
           "set": "blc",
           "collectorNumber": "21",
+          "foil": false
+        },
+        {
+          "qty": 1,
+          "name": "Aggravated Assault",
+          "set": "wot",
+          "collectorNumber": "39",
           "foil": false
         },
         {
@@ -66,6 +73,13 @@
           "name": "Augur of Autumn",
           "set": "dsc",
           "collectorNumber": "171",
+          "foil": false
+        },
+        {
+          "qty": 1,
+          "name": "Awakening Zone",
+          "set": "m3c",
+          "collectorNumber": "222",
           "foil": false
         },
         {
@@ -245,9 +259,9 @@
         },
         {
           "qty": 1,
-          "name": "Goblin Warchief",
-          "set": "plst",
-          "collectorNumber": "J22-548",
+          "name": "Goblin Ringleader",
+          "set": "m20",
+          "collectorNumber": "143",
           "foil": false
         },
         {
@@ -382,6 +396,13 @@
           "set": "m3c",
           "collectorNumber": "302",
           "foil": false
+        },
+        {
+          "qty": 1,
+          "name": "Ojer Axonil, Deepest Might",
+          "set": "lci",
+          "collectorNumber": "158",
+          "foil": true
         },
         {
           "qty": 1,
@@ -525,6 +546,13 @@
         },
         {
           "qty": 1,
+          "name": "Skirk Prospector",
+          "set": "dom",
+          "collectorNumber": "144",
+          "foil": false
+        },
+        {
+          "qty": 1,
           "name": "Smoldering Marsh",
           "set": "ecc",
           "collectorNumber": "168",
@@ -602,37 +630,9 @@
         },
         {
           "qty": 1,
-          "name": "Aggravated Assault",
-          "set": "wot",
-          "collectorNumber": "39",
-          "foil": false
-        },
-        {
-          "qty": 1,
-          "name": "Awakening Zone",
-          "set": "m3c",
-          "collectorNumber": "222",
-          "foil": false
-        },
-        {
-          "qty": 1,
-          "name": "Goblin Ringleader",
-          "set": "m20",
-          "collectorNumber": "143",
-          "foil": false
-        },
-        {
-          "qty": 1,
-          "name": "Ojer Axonil, Deepest Might",
-          "set": "lci",
-          "collectorNumber": "158",
-          "foil": true
-        },
-        {
-          "qty": 1,
-          "name": "Skirk Prospector",
-          "set": "dom",
-          "collectorNumber": "144",
+          "name": "Mana Vault",
+          "set": "4ed",
+          "collectorNumber": "334",
           "foil": false
         }
       ],
