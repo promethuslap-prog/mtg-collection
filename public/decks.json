@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Moxfield",
-  "updatedAt": "2026-11-30T18:33:11-08:00",
+  "updatedAt": "2026-11-30T19:01:05-08:00",
   "decks": [
     {
       "id": "kSTJWQLfF0qD7VUPmHsl1w",
@@ -84,6 +84,13 @@
         },
         {
           "qty": 1,
+          "name": "Calliope's Song",
+          "set": "sld",
+          "collectorNumber": "7051",
+          "foil": false
+        },
+        {
+          "qty": 1,
           "name": "Cascading Cataracts",
           "set": "m3c",
           "collectorNumber": "326",
@@ -115,13 +122,6 @@
           "name": "Conspicuous Snoop",
           "set": "plst",
           "collectorNumber": "M21-139",
-          "foil": false
-        },
-        {
-          "qty": 1,
-          "name": "Corrupted Crossroads",
-          "set": "m3c",
-          "collectorNumber": "332",
           "foil": false
         },
         {
@@ -301,13 +301,6 @@
         },
         {
           "qty": 1,
-          "name": "Ignoble Hierarch",
-          "set": "ecc",
-          "collectorNumber": "52",
-          "foil": false
-        },
-        {
-          "qty": 1,
           "name": "Impact Tremors",
           "set": "fdn",
           "collectorNumber": "717",
@@ -370,17 +363,10 @@
           "foil": false
         },
         {
-          "qty": 4,
+          "qty": 7,
           "name": "Mountain",
           "set": "ecl",
           "collectorNumber": "272",
-          "foil": false
-        },
-        {
-          "qty": 3,
-          "name": "Mountain",
-          "set": "fdn",
-          "collectorNumber": "278",
           "foil": false
         },
         {
@@ -395,13 +381,6 @@
           "name": "Mystic Forge",
           "set": "m3c",
           "collectorNumber": "302",
-          "foil": false
-        },
-        {
-          "qty": 1,
-          "name": "Norin the Wary",
-          "set": "tsp",
-          "collectorNumber": "171",
           "foil": false
         },
         {
@@ -539,13 +518,6 @@
         },
         {
           "qty": 1,
-          "name": "Seething Song",
-          "set": "sld",
-          "collectorNumber": "7051",
-          "foil": false
-        },
-        {
-          "qty": 1,
           "name": "Skinrender",
           "set": "ecc",
           "collectorNumber": "86",
@@ -564,13 +536,6 @@
           "set": "m3c",
           "collectorNumber": "305",
           "foil": false
-        },
-        {
-          "qty": 1,
-          "name": "Solphim, Mayhem Dominus",
-          "set": "one",
-          "collectorNumber": "150",
-          "foil": true
         },
         {
           "qty": 1,
@@ -623,13 +588,6 @@
         },
         {
           "qty": 1,
-          "name": "Warping Wail",
-          "set": "m3c",
-          "collectorNumber": "162",
-          "foil": false
-        },
-        {
-          "qty": 1,
           "name": "Weftstalker Ardent",
           "set": "eoe",
           "collectorNumber": "169",
@@ -641,6 +599,41 @@
           "set": "snc",
           "collectorNumber": "131",
           "foil": true
+        },
+        {
+          "qty": 1,
+          "name": "Aggravated Assault",
+          "set": "wot",
+          "collectorNumber": "39",
+          "foil": false
+        },
+        {
+          "qty": 1,
+          "name": "Awakening Zone",
+          "set": "m3c",
+          "collectorNumber": "222",
+          "foil": false
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Ringleader",
+          "set": "m20",
+          "collectorNumber": "143",
+          "foil": false
+        },
+        {
+          "qty": 1,
+          "name": "Ojer Axonil, Deepest Might",
+          "set": "lci",
+          "collectorNumber": "158",
+          "foil": true
+        },
+        {
+          "qty": 1,
+          "name": "Skirk Prospector",
+          "set": "dom",
+          "collectorNumber": "144",
+          "foil": false
         }
       ],
       "sideboard": []
