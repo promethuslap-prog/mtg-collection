@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T20:09:15-08:00",
+  "updatedAt": "2026-12-14T11:11:22-08:00",
   "orders": [
     {
       "id": "tcg-0a50ad2a5e26",
@@ -950,6 +950,21 @@
           "condition": "Lightly Played",
           "foil": false,
           "raw": "Magic - Zendikar - Expedition Map - Lightly Played"
+        }
+      ]
+    },
+    {
+      "id": "tcg-2a2acaa56204",
+      "date": "2026-12-14",
+      "source": "TCGplayer",
+      "items": [
+        {
+          "qty": 1,
+          "set": "Prophecy",
+          "name": "Rhystic Study",
+          "condition": "Heavily Played",
+          "foil": false,
+          "raw": "Magic - Prophecy - Rhystic Study - Heavily Played"
         }
       ]
     }
