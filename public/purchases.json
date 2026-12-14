@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-19T21:34:46-08:00",
+  "updatedAt": "2026-12-13T20:09:15-08:00",
   "orders": [
     {
       "id": "tcg-0a50ad2a5e26",
@@ -751,6 +751,205 @@
           "condition": "Lightly Played",
           "foil": false,
           "raw": "Magic - Magic 2011 (M11) - Goblin Chieftain - Lightly Played"
+        }
+      ]
+    },
+    {
+      "id": "tcg-07328c4163ae",
+      "date": "2026-12-13",
+      "source": "TCGplayer",
+      "items": [
+        {
+          "qty": 1,
+          "set": "Battle for Zendikar",
+          "name": "Eldrazi Skyspawner",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Battle for Zendikar - Eldrazi Skyspawner - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Battle for Zendikar",
+          "name": "Endless One",
+          "condition": "Moderately Played",
+          "foil": false,
+          "raw": "Magic - Battle for Zendikar - Endless One - Moderately Played"
+        },
+        {
+          "qty": 1,
+          "set": "Battle for Zendikar",
+          "name": "Ulamog, the Ceaseless Hunger",
+          "condition": "Damaged",
+          "foil": false,
+          "raw": "Magic - Battle for Zendikar - Ulamog, the Ceaseless Hunger - Damaged"
+        },
+        {
+          "qty": 1,
+          "set": "Commander 2014",
+          "name": "Cyclonic Rift",
+          "condition": "Lightly Played",
+          "foil": false,
+          "raw": "Magic - Commander 2014 - Cyclonic Rift - Lightly Played"
+        },
+        {
+          "qty": 1,
+          "set": "Commander 2014",
+          "name": "Skullclamp",
+          "condition": "Heavily Played",
+          "foil": false,
+          "raw": "Magic - Commander 2014 - Skullclamp - Heavily Played"
+        },
+        {
+          "qty": 1,
+          "set": "Commander 2014",
+          "name": "Thran Dynamo",
+          "condition": "Damaged",
+          "foil": false,
+          "raw": "Magic - Commander 2014 - Thran Dynamo - Damaged"
+        },
+        {
+          "qty": 1,
+          "set": "Commander: Reality Fracture",
+          "name": "Fact or Fiction",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Commander: Reality Fracture - Fact or Fiction - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Commander: Reality Fracture",
+          "name": "Path to Exile",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Commander: Reality Fracture - Path to Exile - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Commander: Star Trek",
+          "name": "Pongify",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Commander: Star Trek - Pongify - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Dominaria Remastered",
+          "name": "Mind Stone (Retro Frame)",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Dominaria Remastered - Mind Stone (Retro Frame) - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Duel Decks: Merfolk vs. Goblins",
+          "name": "Mind Spring",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Duel Decks: Merfolk vs. Goblins - Mind Spring - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Edge of Eternities",
+          "name": "Breeding Pool",
+          "condition": "Heavily Played",
+          "foil": false,
+          "raw": "Magic - Edge of Eternities - Breeding Pool - Heavily Played"
+        },
+        {
+          "qty": 1,
+          "set": "Kaladesh",
+          "name": "Botanical Sanctum",
+          "condition": "Heavily Played",
+          "foil": false,
+          "raw": "Magic - Kaladesh - Botanical Sanctum - Heavily Played"
+        },
+        {
+          "qty": 1,
+          "set": "Modern Horizons 3",
+          "name": "Worn Powerstone",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Modern Horizons 3 - Worn Powerstone - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Modern Masters 2015",
+          "name": "Kozilek, Butcher of Truth",
+          "condition": "Damaged",
+          "foil": false,
+          "raw": "Magic - Modern Masters 2015 - Kozilek, Butcher of Truth - Damaged"
+        },
+        {
+          "qty": 1,
+          "set": "Oath of the Gatewatch",
+          "name": "Kozilek, the Great Distortion",
+          "condition": "Damaged",
+          "foil": false,
+          "raw": "Magic - Oath of the Gatewatch - Kozilek, the Great Distortion - Damaged"
+        },
+        {
+          "qty": 1,
+          "set": "Oath of the Gatewatch",
+          "name": "Matter Reshaper",
+          "condition": "Lightly Played",
+          "foil": false,
+          "raw": "Magic - Oath of the Gatewatch - Matter Reshaper - Lightly Played"
+        },
+        {
+          "qty": 1,
+          "set": "Oath of the Gatewatch",
+          "name": "Reality Smasher",
+          "condition": "Moderately Played",
+          "foil": false,
+          "raw": "Magic - Oath of the Gatewatch - Reality Smasher - Moderately Played"
+        },
+        {
+          "qty": 1,
+          "set": "Oath of the Gatewatch",
+          "name": "Thought-Knot Seer",
+          "condition": "Lightly Played",
+          "foil": false,
+          "raw": "Magic - Oath of the Gatewatch - Thought-Knot Seer - Lightly Played"
+        },
+        {
+          "qty": 1,
+          "set": "The List Reprints",
+          "name": "Rapid Hybridization (CLU)",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - The List Reprints - Rapid Hybridization (CLU) - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "The Lost Caverns of Ixalan",
+          "name": "Cavern of Souls (0269)",
+          "condition": "Damaged",
+          "foil": false,
+          "raw": "Magic - The Lost Caverns of Ixalan - Cavern of Souls (0269) - Damaged"
+        },
+        {
+          "qty": 1,
+          "set": "Universes Beyond: Fallout",
+          "name": "Swords to Plowshares",
+          "condition": "Near Mint",
+          "foil": false,
+          "raw": "Magic - Universes Beyond: Fallout - Swords to Plowshares - Near Mint"
+        },
+        {
+          "qty": 1,
+          "set": "Urza's Destiny",
+          "name": "Urza's Incubator",
+          "condition": "Heavily Played",
+          "foil": false,
+          "raw": "Magic - Urza's Destiny - Urza's Incubator - Heavily Played"
+        },
+        {
+          "qty": 1,
+          "set": "Zendikar",
+          "name": "Expedition Map",
+          "condition": "Lightly Played",
+          "foil": false,
+          "raw": "Magic - Zendikar - Expedition Map - Lightly Played"
         }
       ]
     }
